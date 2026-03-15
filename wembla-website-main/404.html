@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="es"><head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TMCLBG6C');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>404 - Página no encontrada | Wembla</title>
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="imagenes/Wembla_Icono%20deep%20blue.png"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="style.css" rel="stylesheet"/>
+<script>document.documentElement.style.setProperty("transition","none");window.addEventListener("DOMContentLoaded",()=>{setTimeout(()=>{document.documentElement.style.removeProperty("transition")},100)});</script>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 font-display selection:bg-primary selection:text-white transition-colors duration-300 min-h-screen flex flex-col items-center justify-center mesh-bg">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TMCLBG6C"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+    <div class="absolute inset-0 glow-spotlight pointer-events-none"></div>
+
+    <div class="relative z-10 text-center px-6 max-w-2xl mx-auto">
+        <div class="w-24 h-24 bg-primary/10 rounded-3xl flex items-center justify-center mx-auto mb-8 text-primary shadow-lg shadow-primary/20">
+            <span class="material-icons text-5xl">wifi_off</span>
+        </div>
+        
+        <h1 class="text-7xl md:text-9xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
+            4<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">0</span>4
+        </h1>
+        
+        <h2 class="text-2xl md:text-3xl font-bold mb-6 text-slate-800 dark:text-slate-200">
+            Página fuera del radar
+        </h2>
+        
+        <p class="text-lg text-slate-600 dark:text-slate-400 mb-10">
+            Parece que nuestros agentes no han podido encontrar la página que buscas, o tal vez fue movida a otra dimensión.
+        </p>
+
+        <a href="index.html" class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-white rounded-xl font-bold hover:bg-blue-600 transition-all shadow-xl shadow-primary/20">
+            <span class="material-icons">home</span> Volver al inicio
+        </a>
+    </div>
+
+    <!-- Script for spotlight effect -->
+    <script>
+        document.addEventListener('mousemove', (e) => {
+            const spotlight = document.querySelector('.glow-spotlight');
+            if (spotlight) {
+                const x = (e.clientX / window.innerWidth) * 100;
+                const y = (e.clientY / window.innerHeight) * 100;
+                spotlight.style.setProperty('--x', `${x}%`);
+                spotlight.style.setProperty('--y', `${y}%`);
+            }
+        });
+    </script>
+</body>
+</html>

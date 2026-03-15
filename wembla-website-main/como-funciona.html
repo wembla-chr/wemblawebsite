@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="es"><head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TMCLBG6C');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wembla | ¿Cómo funcionan los Agentes de IA?</title>
+<meta name="description" content="Descubre cómo los Agentes de Inteligencia Artificial pueden transformar tu empresa, automatizando decisiones complejas y escalando tus operaciones."/>
+
+<!-- Open Graph / Social Media -->
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://wembla.com/como-funciona"/>
+<meta property="og:title" content="Wembla | ¿Cómo funcionan los Agentes de IA?"/>
+<meta property="og:description" content="Descubre cómo los Agentes de Inteligencia Artificial pueden transformar tu empresa, automatizando decisiones complejas y escalando tus operaciones."/>
+<meta property="og:image" content="https://wembla.com/imagenes/Wembla_logo%20deep%20blue.png"/>
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="imagenes/Wembla_Icono%20deep%20blue.png"/>
+
+<link href="style.css" rel="stylesheet"/>
+<script>document.documentElement.style.setProperty("transition","none");window.addEventListener("DOMContentLoaded",()=>{setTimeout(()=>{document.documentElement.style.removeProperty("transition")},100)});</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .glass-nav {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid #e2e8f0;
+        }
+        .dark .glass-nav {
+            background-color: rgba(10, 10, 10, 0.7);
+            border-color: rgba(19, 91, 236, 0.1);
+        }
+        .glow-spotlight {
+            background: radial-gradient(circle at var(--x, 50%) var(--y, 50%), rgba(19, 91, 236, 0.15) 0%, rgba(10, 10, 10, 0) 70%);
+        }
+        .light .glow-spotlight {
+            background: radial-gradient(circle at var(--x, 50%) var(--y, 50%), rgba(19, 91, 236, 0.05) 0%, rgba(248, 250, 252, 0) 70%);
+        }
+        .ribbon-track {
+            display: flex;
+            width: max-content;
+            animation: scroll 40s linear infinite;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .whatsapp-pulse {
+            box-shadow: 0 0 0 0 rgba(19, 91, 236, 0.7);
+            animation: pulse-primary 2s infinite;
+        }
+        @keyframes pulse-primary {
+            0% { box-shadow: 0 0 0 0 rgba(19, 91, 236, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(19, 91, 236, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(19, 91, 236, 0); }
+        }
+        .grid-3d {
+            perspective: 1000px;
+        }
+        .card-3d {
+            transform: rotateX(10deg) rotateY(-5deg);
+            transition: transform 0.5s ease;
+        }
+        .card-3d:hover {
+            transform: rotateX(0deg) rotateY(0deg) translateY(-10px);
+        }
+        .mesh-bg {
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(220,100%,15%,1) 0, transparent 50%), 
+                radial-gradient(at 100% 0%, hsla(220,100%,10%,1) 0, transparent 50%);
+        }
+        .light .mesh-bg {
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(220,100%,95%,1) 0, transparent 50%), 
+                radial-gradient(at 100% 0%, hsla(220,100%,98%,1) 0, transparent 50%);
+        }
+        .card-shadow {
+            border-color: rgba(255, 255, 255, 0.05);
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        .dark .card-shadow:hover {
+            border-color: rgba(19, 91, 236, 0.5);
+            background-color: rgba(19, 91, 236, 0.05);
+        }
+        .light .card-shadow {
+            border-color: #e2e8f0;
+            background-color: #ffffff;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .light .card-shadow:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border-color: rgba(19, 91, 236, 0.2);
+        }
+        .mask-edge {
+            mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+            -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+        }
+        .cursor-blink {
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        
+        /* Dynamic Ribbon Hover Effects */
+        .ribbon-track > div {
+            filter: grayscale(100%);
+            opacity: 0.6;
+            transition: all 0.3s ease;
+        }
+        
+        .ribbon-track:hover > div {
+            opacity: 0.4; /* Dim others when interacting */
+        }
+        
+        /* Hovered Item */
+        .ribbon-track > div:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+            transform: scale(1.1);
+            z-index: 10;
+            box-shadow: 0 10px 30px -10px rgba(19, 91, 236, 0.3);
+            border-color: rgba(19, 91, 236, 0.3);
+        }
+        
+        /* Next Sibling */
+        .ribbon-track > div:hover + div {
+            filter: grayscale(0%);
+            opacity: 0.8;
+            transform: scale(1.05);
+        }
+        
+        /* Previous Sibling */
+        .ribbon-track > div:has(+ div:hover) {
+            filter: grayscale(0%);
+            opacity: 0.8;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 font-display selection:bg-primary selection:text-white transition-colors duration-300">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TMCLBG6C"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-6xl">
+<div class="glass-nav px-6 py-4 rounded-xl flex items-center justify-between shadow-lg">
+<a href="index.html" class="flex-shrink-0 flex items-center gap-2 cursor-pointer transition-transform hover:scale-105">
+    <img src="imagenes/Wembla_logo%20deep%20blue.png" alt="Wembla" class="h-8 w-auto dark:hidden block">
+    <img src="imagenes/Wembla_wembla%20white.png" alt="Wembla" class="h-8 w-auto hidden dark:block">
+</a>
+<div class="hidden md:flex items-center gap-8 text-sm font-medium tracking-widest uppercase">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#que-es">¿Qué es?</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#ejemplos">Casos de Uso</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="index.html#servicios">Servicios</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</div>
+<div class="flex items-center gap-3">
+<button id="theme-toggle" aria-label="Cambiar tema" class="hidden md:flex w-10 h-10 items-center justify-center rounded-lg hover:bg-slate-100 dark:hover:bg-white/10 transition-colors text-slate-600 dark:text-slate-300" onclick="toggleTheme()">
+<span class="material-symbols-outlined" id="theme-icon">light_mode</span>
+</button>
+<a class="hidden md:flex p-2 text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="https://www.linkedin.com/company/wemblahn" target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/SVG/linkedin-svgrepo-com.svg" class="w-8 h-8" alt="LinkedIn" />
+</a>
+<a class="transition-transform active:scale-95 whatsapp-pulse rounded-lg h-9 sm:h-10 flex items-center justify-center p-0" href="https://wa.me/50494743695?text=Me%20gustaria%20automatizar%20mi%20negocio." target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/SVG/Digital_Glyph_Green.svg" width="36" height="36" alt="WhatsApp" class="h-9 w-9 p-0.5 object-contain block dark:hidden sm:hidden rounded-lg">
+    <img src="imagenes/SVG/Digital_Glyph_White.svg" width="36" height="36" alt="WhatsApp" class="h-9 w-9 p-0.5 object-contain hidden dark:block dark:sm:hidden rounded-lg">
+    <img src="imagenes/SVG/WhatsAppButtonGreenMedium.svg" width="130" height="40" alt="WhatsApp" class="h-10 w-auto hidden sm:block dark:hidden rounded-lg">
+    <img src="imagenes/SVG/WhatsAppButtonWhiteMedium.svg" width="130" height="40" alt="WhatsApp" class="h-10 w-auto hidden dark:sm:block rounded-lg">
+</a>
+<button aria-label="Menú" class="md:hidden w-9 h-9 flex items-center justify-center rounded-lg hover:bg-slate-100 dark:hover:bg-white/10 transition-colors text-slate-600 dark:text-slate-300" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden glass-nav mt-2 rounded-xl shadow-lg p-4 animate-fade-in-up" style="animation-duration:0.2s">
+<div class="flex flex-col gap-3 text-sm font-medium tracking-widest uppercase">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors py-2 border-b border-slate-200 dark:border-white/10" href="#que-es">¿Qué es?</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors py-2 border-b border-slate-200 dark:border-white/10" href="#ejemplos">Casos de Uso</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors py-2 border-b border-slate-200 dark:border-white/10" href="index.html#servicios">Servicios</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors py-2" href="#contacto">Contacto</a>
+</div>
+<div class="flex items-center justify-between mt-3 pt-3 border-t border-slate-200 dark:border-white/10">
+<a class="p-2 text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="https://www.linkedin.com/company/wemblahn" target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/SVG/linkedin-svgrepo-com.svg" class="w-6 h-6" alt="LinkedIn" />
+</a>
+<button aria-label="Cambiar tema" class="flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10 transition-colors text-slate-600 dark:text-slate-300 text-sm" onclick="toggleTheme()">
+<span class="material-symbols-outlined text-base" id="theme-icon-mobile">light_mode</span>
+<span id="theme-label-mobile">Modo Claro</span>
+</button>
+</div>
+</div>
+</nav>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuBtn = document.querySelector('button[aria-label="Menú"]');
+    
+    if(mobileMenu && menuBtn) {
+        // Close when clicking a link inside mobile menu
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Close when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    }
+});
+
+function toggleTheme(){
+    document.documentElement.classList.toggle('dark');
+    document.documentElement.classList.toggle('light');
+    updateThemeIcons();
+}
+function updateThemeIcons(){
+    var isDark = document.documentElement.classList.contains('dark');
+    var icon = isDark ? 'light_mode' : 'dark_mode';
+    var label = isDark ? 'Modo Claro' : 'Modo Oscuro';
+    document.getElementById('theme-icon').textContent = icon;
+    document.getElementById('theme-icon-mobile').textContent = icon;
+    document.getElementById('theme-label-mobile').textContent = label;
+}
+updateThemeIcons();
+</script>
+<main>
+<!-- Hero Section: Como Funciona -->
+<section class="pt-32 pb-20 relative overflow-hidden bg-background-light dark:bg-background-dark min-h-[60vh] flex items-center">
+    <!-- Grid Background -->
+    <div class="absolute inset-0 grid-bg opacity-50 dark:opacity-20"></div>
+    <!-- Ambient Gradients -->
+    <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-primary/20 rounded-full blur-[120px] -translate-y-1/2 translate-x-1/3 opacity-50 dark:opacity-100"></div>
+    <div class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-blue-400/20 rounded-full blur-[100px] translate-y-1/3 -translate-x-1/4 opacity-50 dark:opacity-100"></div>
+
+    <div class="container mx-auto px-6 relative z-10">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/80 dark:bg-white/5 border border-slate-200 dark:border-white/10 backdrop-blur-md mb-8 text-sm font-medium text-slate-700 dark:text-slate-300 shadow-sm animate-fade-in">
+                <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                El futuro del trabajo
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight text-slate-900 dark:text-white mb-8 leading-tight animate-fade-in-up" style="animation-delay: 0.1s;">
+                ¿Qué son los <br/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Agentes de IA?</span>
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-slate-600 dark:text-slate-400 leading-relaxed mb-12 animate-fade-in-up" style="animation-delay: 0.2s;">
+                Más allá de los chatbots simples. Descubre cómo el software con capacidad de toma de decisiones está revolucionando la eficiencia operativa.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Educational Content Section -->
+<section class="py-24 relative bg-white dark:bg-background-dark border-t border-slate-200 dark:border-white/5" id="que-es">
+    <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-32">
+            <div>
+                <h2 class="text-3xl md:text-5xl font-bold mb-6 text-slate-900 dark:text-white">Autonomía con Propósito</h2>
+                <div class="h-1 w-20 bg-primary mb-8"></div>
+                <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+                    A diferencia de la automatización tradicional que "sigue un menú", un Agente de IA es un programa impulsado por Modelos de Lenguaje Grande (LLMs) que tiene la capacidad de <strong>razonar, planificar y ejecutar</strong> tareas complejas.
+                </p>
+                <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Le das un objetivo (ej. "Encuentra prospectos de ventas en LinkedIn y envíales un correo personalizado"), y el Agente divide el problema en pasos, decide qué herramientas usar, y ajusta su estrategia si encuentra obstáculos.
+                </p>
+            </div>
+            <div class="relative">
+                <div class="absolute inset-0 bg-primary/5 rounded-3xl transform rotate-3 scale-105"></div>
+                <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 p-8 rounded-3xl relative shadow-xl">
+                    <!-- Visualization of traditional vs Agent -->
+                    <div class="space-y-8">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-2 block">Automatización Tradicional (Basada en Reglas)</span>
+                            <div class="flex items-center gap-2">
+                                <div class="w-8 h-8 rounded bg-slate-100 dark:bg-slate-800 flex items-center justify-center">A</div>
+                                <span class="material-icons text-slate-400 text-sm">arrow_forward</span>
+                                <div class="w-8 h-8 rounded bg-slate-100 dark:bg-slate-800 flex items-center justify-center">B</div>
+                                <span class="material-icons text-slate-400 text-sm">arrow_forward</span>
+                                <div class="w-8 h-8 rounded bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-red-500">X (Error)</div>
+                                <span class="text-sm text-slate-500 ml-2">El flujo se rompe.</span>
+                            </div>
+                        </div>
+                        <div class="h-px bg-slate-200 dark:bg-white/10 w-full"></div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-primary mb-2 block">Agente de IA (Autónomo)</span>
+                            <div class="flex items-center gap-2">
+                                <div class="w-8 h-8 rounded bg-primary/20 text-primary flex items-center justify-center font-bold">🎯</div>
+                                <span class="material-icons text-primary/50 text-sm">arrow_forward</span>
+                                <div class="w-8 h-8 rounded bg-primary/10 text-primary flex items-center justify-center">A</div>
+                                <span class="material-icons text-primary/50 text-sm">arrow_forward</span>
+                                <div class="w-8 h-8 rounded bg-primary/10 text-primary flex items-center justify-center text-red-500 relative group">
+                                    X
+                                    <span class="absolute -top-8 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity">Obstáculo</span>
+                                </div>
+                                <span class="material-icons text-primary text-sm animate-bounce">subdirectory_arrow_right</span>
+                                <div class="w-8 h-8 rounded bg-primary text-white flex items-center justify-center shadow-lg shadow-primary/30">C</div>
+                                <span class="text-sm text-slate-900 dark:text-white font-medium ml-2">Evalúa alternativa y completa la tarea.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- How they work: 3 Pillars -->
+        <div class="mb-32">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6 text-slate-900 dark:text-white">La Arquitectura</h2>
+                <p class="text-slate-600 dark:text-slate-400">Todo Agente de IA funcional opera bajo tres pilares fundamentales que le otorgan su autonomía.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pillar 1 -->
+                <div class="bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-white/10 p-8 rounded-2xl hover:border-primary/50 transition-colors">
+                    <div class="w-14 h-14 bg-white dark:bg-slate-800 rounded-xl flex items-center justify-center shadow-sm mb-6 text-primary">
+                        <span class="material-icons text-3xl">psychology</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">Cerebro (Razonamiento)</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                        El núcleo del agente, impulsado por un LLM (como ChatGPT o Claude). Es responsable de entender el objetivo, analizar el contexto, planificar los pasos lógicos y tomar micro-decisiones sobre la marcha.
+                    </p>
+                </div>
+                <!-- Pillar 2 -->
+                <div class="bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-white/10 p-8 rounded-2xl hover:border-primary/50 transition-colors">
+                    <div class="w-14 h-14 bg-white dark:bg-slate-800 rounded-xl flex items-center justify-center shadow-sm mb-6 text-primary">
+                        <span class="material-icons text-3xl">memory</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">Memoria (Contexto)</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                        Retiene información a corto plazo (pasos recientes) y largo plazo (historial de clientes, base de datos de la empresa). Esto le permite no repetir errores y mantener la continuidad en flujos largos.
+                    </p>
+                </div>
+                <!-- Pillar 3 -->
+                <div class="bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-white/10 p-8 rounded-2xl hover:border-primary/50 transition-colors">
+                    <div class="w-14 h-14 bg-white dark:bg-slate-800 rounded-xl flex items-center justify-center shadow-sm mb-6 text-primary">
+                        <span class="material-icons text-3xl">construction</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">Herramientas (Acción)</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                        La conexión al mundo real mediante APIs o MCPs. El Agente puede navegar por internet, leer correos, editar hojas de cálculo, interactuar con tu CRM o enviar mensajes en tu nombre.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Dynamic Agent Examples Section (Placeholder for next step) -->
+<section class="py-24 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-white/5" id="ejemplos">
+    <div class="container mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6 text-slate-900 dark:text-white">Agentes en Acción</h2>
+            <p class="text-lg text-slate-600 dark:text-slate-400">Casos de uso reales que demuestran el poder de la autonomía inteligente.</p>
+        </div>
+        
+        <!-- Examples UI -->
+        <div class="grid lg:grid-cols-12 gap-8 max-w-6xl mx-auto">
+            <!-- Sidebar: Agent List -->
+            <div class="lg:col-span-4 space-y-4">
+                <button class="agent-tab active w-full text-left p-6 rounded-2xl border-2 border-primary bg-primary/5 transition-all text-slate-800 dark:text-white" onclick="selectAgent('b2b', event)">
+                    <h3 class="font-bold mb-2 flex items-center gap-2">
+                        <span class="material-icons text-primary">person_search</span> Prospección B2B
+                    </h3>
+                    <p class="text-sm text-slate-500">Encuentra prospectos ideales en LinkedIn e inyecta secuencias en HubSpot.</p>
+                </button>
+                <button class="agent-tab w-full text-left p-6 rounded-2xl border-2 border-transparent bg-white dark:bg-slate-900/50 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all card-shadow text-slate-800 dark:text-white" onclick="selectAgent('support', event)">
+                    <h3 class="font-bold mb-2 flex items-center gap-2">
+                        <span class="material-icons text-blue-500">support_agent</span> Soporte Autónomo
+                    </h3>
+                    <p class="text-sm text-slate-500">Categoriza tickets, consulta manuales internos y responde a clientes vía Zendesk.</p>
+                </button>
+                <button class="agent-tab w-full text-left p-6 rounded-2xl border-2 border-transparent bg-white dark:bg-slate-900/50 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all card-shadow text-slate-800 dark:text-white" onclick="selectAgent('finance', event)">
+                    <h3 class="font-bold mb-2 flex items-center gap-2">
+                        <span class="material-icons text-green-500">receipt_long</span> Procesamiento Contable
+                    </h3>
+                    <p class="text-sm text-slate-500">Extrae datos de PDFs, aprueba límites de gasto y los carga al ERP y Excel.</p>
+                </button>
+            </div>
+            
+            <!-- Main Content: Terminal Simulator -->
+            <div class="lg:col-span-8 bg-[#0A0A0A] rounded-2xl border border-slate-800 overflow-hidden shadow-2xl relative text-left">
+                <!-- Terminal Header -->
+                <div class="bg-slate-900 px-4 py-3 flex items-center border-b border-slate-800">
+                    <div class="flex gap-2">
+                        <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
+                        <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+                        <div class="w-3 h-3 rounded-full bg-green-500/80"></div>
+                    </div>
+                    <span class="ml-4 text-xs font-mono text-slate-500">agent-runtime ~ zsh</span>
+                </div>
+                <!-- Terminal Body -->
+                <div class="p-6 font-mono text-sm h-[350px] overflow-y-auto" id="agent-terminal-output">
+                    <!-- Output populated by JS -->
+                </div>
+                <!-- Controls -->
+                <div class="absolute bottom-6 right-6">
+                    <button class="bg-primary hover:bg-blue-600 text-white shadow-lg shadow-primary/30 px-5 py-2.5 rounded-xl font-bold text-sm tracking-wide transition-colors flex items-center gap-2" onclick="runAgentSimulation()">
+                        <span class="material-icons text-sm">play_arrow</span> <span id="sim-btn-text">Ejecutar Agente</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="pt-24 pb-12 bg-slate-50 dark:bg-background-dark border-t border-slate-200 dark:border-white/5 relative" id="contacto">
+<div class="container mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+<div class="col-span-1 md:col-span-1">
+<a href="index.html" class="flex items-center gap-2 mb-6 cursor-pointer transition-transform hover:scale-105 inline-block">
+    <img src="imagenes/Wembla_logo%20deep%20blue.png" alt="Wembla" class="h-8 w-auto dark:hidden block" loading="lazy">
+    <img src="imagenes/Wembla_wembla%20white.png" alt="Wembla" class="h-8 w-auto hidden dark:block" loading="lazy">
+</a>
+<p class="text-slate-500 text-sm leading-relaxed mb-6">
+                    Evolucion operativa: delegando lo rutinario para potenciar lo humano.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-lg bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 flex items-center justify-center hover:bg-primary/20 hover:border-primary/50 transition-all text-slate-600 dark:text-white" href="https://www.linkedin.com/company/wemblahn" target="_blank">
+    <img src="imagenes/SVG/linkedin-svgrepo-com.svg" class="w-6 h-6" alt="LinkedIn" loading="lazy" />
+</a>
+<a class="w-12 h-12 rounded-lg bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 flex items-center justify-center hover:bg-primary/20 hover:border-primary/50 transition-all text-slate-600 dark:text-white" href="https://www.facebook.com/profile.php?id=61580222077674&ref=PROFILE_EDIT_xav_ig_profile_page_web" target="_blank">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" class="w-5 h-5" alt="Facebook" loading="lazy" />
+</a>
+<a class="w-12 h-12 rounded-lg bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 flex items-center justify-center hover:bg-primary/20 hover:border-primary/50 transition-all text-slate-600 dark:text-white" href="https://www.threads.net/@wembla.hn?xmt=AQF0ABneNYzxiKntG_rHWxV647nkXPRUD9OVNRHWAyLhWaE" target="_blank">
+    <img src="https://cdn.simpleicons.org/threads/000000" class="w-5 h-5 dark:invert" alt="Threads" loading="lazy" />
+</a>
+<a class="w-12 h-12 rounded-lg bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 flex items-center justify-center hover:bg-primary/20 hover:border-primary/50 transition-all text-slate-600 dark:text-white" href="https://www.instagram.com/wembla.hn/" target="_blank">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" class="w-5 h-5" alt="Instagram" loading="lazy" />
+</a>
+</div>
+</div>
+<div class="col-span-1">
+<h4 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-[0.2em] text-xs">Navegación</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="index.html">Inicio</a></li>
+<li><a class="hover:text-primary transition-colors" href="index.html#servicios">Servicios</a></li>
+<!-- <li><a class="hover:text-primary transition-colors" href="#">Estudios de Caso</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Blog</a></li> -->
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-[0.2em] text-xs">Legal</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="privacidad.html">Privacidad y Confidencialidad</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-[0.2em] text-xs">Suscripción</h4>
+<p class="text-sm text-slate-500 mb-4">Conoce mas sobre las noticias de IA y sus usos.</p>
+<form id="newsletter-form" class="relative" onsubmit="submitForm(event, 'newsletter-form')">
+<input id="newsletter-email" class="w-full bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-primary transition-colors text-slate-900 dark:text-white" placeholder="Email" type="email" required/>
+<button id="newsletter-submit" type="submit" class="absolute right-2 top-1/2 -translate-y-1/2 text-primary font-bold text-xs uppercase hover:text-primary/80 transition-colors">Enviar</button>
+</form>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-200 dark:border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="text-xs text-slate-500 uppercase tracking-widest">© 2026 CHR S. A. de C. V. | WEMBLA | Todos los derechos reservados.</span>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+<span class="text-xs text-slate-500 uppercase tracking-widest">Creado por Wembla.</span>
+</div>
+</div>
+</div>
+</footer>
+<a id="typebot-custom-trigger" class="fixed bottom-8 right-8 w-14 h-14 bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 rounded-full flex items-center justify-center z-[60] whatsapp-pulse group transition-transform hover:scale-110 p-3 shadow-xl cursor-pointer">
+    <img src="imagenes/Wembla_Icono%20deep%20blue.png" class="w-full h-full object-contain dark:hidden block" alt="Autómata de Chat" loading="lazy" />
+    <img src="imagenes/Wembla_Icono%20grey.png" class="w-full h-full object-contain hidden dark:block" alt="Autómata de Chat" loading="lazy" />
+</a>
+
+<script type="module">
+import Typebot from 'https://cdn.jsdelivr.net/npm/@typebot.io/js@0/dist/web.js'
+
+Typebot.initPopup({
+  typebot: "wembla-brief-1g3pw0a",
+  apiHost: "https://bot.wembla.com",
+  theme: {
+    chatWindow: { backgroundColor: "#cccbcb" },
+  },
+});
+
+document.getElementById('typebot-custom-trigger').addEventListener('click', (e) => {
+  e.preventDefault();
+  // Push Typebot open event to dataLayer for GTM
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({'event': 'typebot_open'});
+  Typebot.toggle();
+});
+</script>
+
+<!-- Modals Specific to Index are removed, keeping Success Modal for Contact Form -->
+
+<!-- Modal: Mensaje Enviado -->
+<div id="modal-success" class="modal fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
+    <div class="modal-backdrop absolute inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity" onclick="closeModal('modal-success')"></div>
+    <div class="modal-content relative bg-white dark:bg-slate-900 rounded-2xl shadow-2xl w-full max-w-sm overflow-hidden transform scale-95 transition-transform duration-300 text-center">
+        <button onclick="closeModal('modal-success')" class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors z-10">
+            <span class="material-icons text-sm">close</span>
+        </button>
+        <div class="p-8 pb-10">
+            <div class="w-20 h-20 bg-green-100 dark:bg-green-900/30 text-green-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                <span class="material-icons text-4xl">check_circle</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-2 text-slate-900 dark:text-white">¡Gracias!</h3>
+            <p class="text-slate-600 dark:text-slate-400">Hemos recibido tu mensaje. Nos pondremos en contacto contigo pronto.</p>
+            <button onclick="closeModal('modal-success')" class="mt-8 w-full bg-primary text-white py-3 rounded-xl font-bold hover:bg-primary/90 transition-all">Aceptar</button>
+        </div>
+    </div>
+</div>
+
+    <script>
+        // Modal Logic
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            
+            // Trigger animation
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                const content = modal.querySelector('.modal-content');
+                if (content) {
+                    content.classList.remove('scale-95');
+                    content.classList.add('scale-100');
+                }
+            }, 10);
+            
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            
+            modal.classList.add('opacity-0');
+            const content = modal.querySelector('.modal-content');
+            if (content) {
+                content.classList.remove('scale-100');
+                content.classList.add('scale-95');
+            }
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }, 300);
+        }
+
+        // Webhook Submission Logic
+        async function submitForm(event, formId) {
+            event.preventDefault();
+            const btn = document.getElementById(formId === 'contact-form' ? 'contact-submit' : 'newsletter-submit');
+            const originalText = btn.innerHTML;
+            
+            // Loading state
+            btn.innerHTML = formId === 'contact-form' 
+                ? '<span class="material-icons animate-spin">refresh</span> Enviando...' 
+                : '...';
+            btn.disabled = true;
+
+            const payload = { source: formId };
+            if (formId === 'contact-form') {
+                payload.name = document.getElementById('contact-name').value;
+                payload.email = document.getElementById('contact-email').value;
+                payload.description = document.getElementById('contact-description').value;
+            } else {
+                payload.email = document.getElementById('newsletter-email').value;
+            }
+
+            try {
+                // Using Cloudflare Function proxy to hide API key
+                const response = await fetch('/api/submit', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (response.ok) {
+                    if (formId === 'contact-form') {
+                        document.getElementById('contact-form').reset();
+                        // Push conversion event to dataLayer for GTM
+                        window.dataLayer = window.dataLayer || [];
+                        window.dataLayer.push({'event': 'contact_form_submit'});
+                        openModal('modal-success');
+                    } else {
+                        document.getElementById('newsletter-form').reset();
+                        btn.innerHTML = '<span class="material-icons text-green-500 font-bold">check</span>';
+                        setTimeout(() => { btn.innerHTML = originalText; btn.disabled = false; }, 3000);
+                        return; // return early to avoid reset below
+                    }
+                } else {
+                    alert('Hubo un error al enviar el mensaje. Inténtalo de nuevo.');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('No se pudo conectar con el servidor. Por favor, revisa tu conexión.');
+            }
+            
+            btn.innerHTML = originalText;
+            btn.disabled = false;
+        }
+
+        // Existing Scripts
+        document.addEventListener('mousemove', (e) => {
+            const spotlight = document.querySelector('.glow-spotlight');
+            if (spotlight) {
+                const x = (e.clientX / window.innerWidth) * 100;
+                const y = (e.clientY / window.innerHeight) * 100;
+                spotlight.style.setProperty('--y', `${y}%`);
+            }
+        });
+
+        // Agent Simulation Logic
+        const agentData = {
+            'b2b': {
+                name: 'Prospección B2B',
+                steps: [
+                    { text: "> Recibiendo objetivo: 'Encontrar 5 leads de logística en <span class=\"text-cyan-400 underline decoration-cyan-400/50 underline-offset-4\">LinkedIn</span> y agregarlos al CRM.'", delay: 800 },
+                    { text: "⏳ Analizando perfil del cliente ideal (<span class=\"text-fuchsia-400 font-bold\">ICP</span>)...", color: "text-blue-400", delay: 1200 },
+                    { text: "✓ <span class=\"text-fuchsia-400 font-bold\">ICP</span> definido. Iniciando búsqueda paramétrica...", color: "text-green-500", delay: 1000 },
+                    { text: "⏳ Extrayendo 5 perfiles con cargo 'Director de Operaciones'...", color: "text-blue-400", delay: 1500 },
+                    { text: "✓ Extracción completada. Evaluando relevancia de perfiles...", color: "text-green-500", delay: 1000 },
+                    { text: "⚠️ Perfil 3 no cumple criterios (Industria errónea). Buscando reemplazo...", color: "text-yellow-500", delay: 1200 },
+                    { text: "✓ Reemplazo encontrado. Extrayendo emails corporativos vía <span class=\"text-cyan-400 underline decoration-cyan-400/50 underline-offset-4\">Apollo</span>...", color: "text-green-500", delay: 1500 },
+                    { text: "⏳ Redactando secuencias de correo hyper-personalizadas usando contexto del perfil...", color: "text-blue-400", delay: 2000 },
+                    { text: "✓ Secuencias dinámicas inyectadas a <span class=\"text-cyan-400 underline decoration-cyan-400/50 underline-offset-4\">HubSpot</span> de forma exitosa.", color: "text-green-500", delay: 800 },
+                    { text: "> Tarea finalizada. Tiempo ahorrado: 45 minutos. 🚀", delay: 500, bold: true }
+                ]
+            },
+            'support': {
+                name: 'Soporte Autónomo',
+                steps: [
+                    { text: "> Recibiendo ticket #8942 de <span class=\"text-cyan-400 underline decoration-cyan-400/50 underline-offset-4\">Zendesk</span>: 'No puedo acceder a mi cuenta, página en blanco.'", delay: 800 },
+                    { text: "⏳ Clasificando intención y analizando sentimiento del mensaje...", color: "text-blue-400", delay: 1000 },
+                    { text: "✓ Intención: Error de Acceso. Sentimiento: Frustrado. Prioridad: ALTA.", color: "text-green-500", delay: 800 },
+                    { text: "⏳ Consultando base de conocimiento interna usando <span class=\"text-fuchsia-400 font-bold\">RAG</span> (<span class=\"text-fuchsia-400 font-bold\">Retreival-Augmented Generation</span>)...", color: "text-blue-400", delay: 1800 },
+                    { text: "✓ Información localizada: Problema conocido al limpiar cookies en versión v2.4", color: "text-green-500", delay: 1200 },
+                    { text: "⏳ Chequeando estado del servidor vía <span class=\"text-fuchsia-400 font-bold\">API</span> para descartar caída general...", color: "text-blue-400", delay: 1000 },
+                    { text: "✓ Servidor Operativo. Procediendo a formular respuesta al cliente...", color: "text-green-500", delay: 800 },
+                    { text: "> Enviando respuesta con pasos guiados de resolución y link a FAQ...", delay: 800 },
+                    { text: "✓ Ticket actualizado a estado 'Esperando al Cliente'.", color: "text-green-500", delay: 500 },
+                    { text: "> Tarea finalizada. Agente listo para el siguiente ticket. ⚡", delay: 500, bold: true }
+                ]
+            },
+            'finance': {
+                name: 'Procesamiento Contable',
+                steps: [
+                    { text: "> Desencadenador activado: Se recibieron 3 facturas PDF en bandeja 'cuentas@empresa.com'.", delay: 800 },
+                    { text: "⏳ Ejecutando análisis <span class=\"text-fuchsia-400 font-bold\">OCR</span> y extracción estructurada vía <span class=\"text-fuchsia-400 font-bold\">LLM</span>...", color: "text-blue-400", delay: 2000 },
+                    { text: "✓ Datos extraídos: Proveedores, Fechas, Conceptos, Subtotales e Impuestos.", color: "text-green-500", delay: 1000 },
+                    { text: "⚠️ Factura 2 (Servicios IT) requiere validación cruzada. Total: $4,500.", color: "text-yellow-500", delay: 1200 },
+                    { text: "⏳ Consultando límites de presupuesto departamental en <span class=\"text-cyan-400 underline decoration-cyan-400/50 underline-offset-4\">ERP</span> (<span class=\"text-cyan-400 underline decoration-cyan-400/50 underline-offset-4\">Odoo</span>)...", color: "text-blue-400", delay: 1500 },
+                    { text: "✓ Total entra en el presupuesto del Q3. Validando formato fiscal...", color: "text-green-500", delay: 1000 },
+                    { text: "⏳ Insertando asientos contables y actualizando <span class=\"text-fuchsia-400 font-bold\">Dashboard Maestro</span> en <span class=\"text-cyan-400 underline decoration-cyan-400/50 underline-offset-4\">Google Sheets</span>...", color: "text-blue-400", delay: 1500 },
+                    { text: "✓ Finanzas actualizadas. PDFs guardados en <span class=\"text-cyan-400 underline decoration-cyan-400/50 underline-offset-4\">SharePoint</span> corporativo.", color: "text-green-500", delay: 800 },
+                    { text: "> Tarea finalizada. Resumen de operaciones enviado a #finanzas-alertas en <span class=\"text-cyan-400 underline decoration-cyan-400/50 underline-offset-4\">Slack</span>. 📊", delay: 500, bold: true }
+                ]
+            }
+        };
+
+        let currentAgent = 'b2b';
+        let simulationTimeout = null;
+        let activeProcess = false;
+
+        function selectAgent(agentId, event) {
+            if (activeProcess) return; // Prevent switching while running
+            
+            currentAgent = agentId;
+            
+            // Update tabs visually
+            document.querySelectorAll('.agent-tab').forEach(tab => {
+                tab.classList.remove('border-primary', 'bg-primary/5', 'active');
+                tab.classList.add('border-transparent');
+            });
+            
+            event.currentTarget.classList.add('border-primary', 'bg-primary/5', 'active');
+            event.currentTarget.classList.remove('border-transparent');
+            
+            resetTerminal();
+        }
+
+        function resetTerminal() {
+            clearTimeout(simulationTimeout);
+            activeProcess = false;
+            const terminal = document.getElementById('agent-terminal-output');
+            const btnText = document.getElementById('sim-btn-text');
+            btnText.textContent = "Ejecutar Agente";
+            
+            let iconColor = currentAgent === 'b2b' ? 'text-primary' : currentAgent === 'support' ? 'text-blue-500' : 'text-green-500';
+            
+            terminal.innerHTML = `
+                <div class="text-slate-500 mb-6 flex flex-col items-center justify-center h-full opacity-70">
+                    <span class="material-icons text-4xl mb-3 ${iconColor}">terminal</span>
+                    <span>El Agente <strong>${agentData[currentAgent].name}</strong> está inactivo.</span>
+                    <span class="text-xs mt-2">Haz clic en Ejecutar para iniciar simulación.</span>
+                </div>
+            `;
+        }
+
+        async function runAgentSimulation() {
+            if (activeProcess) return;
+            activeProcess = true;
+            
+            clearTimeout(simulationTimeout);
+            const terminal = document.getElementById('agent-terminal-output');
+            const btnText = document.getElementById('sim-btn-text');
+            
+            btnText.textContent = "Procesando...";
+            terminal.innerHTML = '';
+            
+            const steps = agentData[currentAgent].steps;
+            
+            for (let i = 0; i < steps.length; i++) {
+                if (!activeProcess) break; // In case of hard resets
+                
+                const step = steps[i]; // Define step outside the setTimeout
+                
+                await new Promise(resolve => {
+                    simulationTimeout = setTimeout(() => {
+                        const div = document.createElement('div');
+                        div.className = `mb-3 animate-fade-in-up flex gap-3`;
+                        div.style.animationDuration = '0.3s';
+                        
+                        // Add timestamp
+                        const now = new Date();
+                        const timeStr = `${now.getHours().toString().padStart(2, '0')}:${now.getMinutes().toString().padStart(2, '0')}:${now.getSeconds().toString().padStart(2, '0')}`;
+                        
+                        div.innerHTML = `<span class="text-slate-600 dark:text-slate-600 select-none">[${timeStr}]</span> <span class="${step.color || 'text-slate-300'} ${step.bold ? 'font-bold' : ''}">${step.text}</span>`;
+                        
+                        terminal.appendChild(div);
+                        terminal.scrollTop = terminal.scrollHeight; // Auto scroll
+                        resolve();
+                    }, step.delay);
+                });
+            }
+            
+            btnText.textContent = "Reiniciar";
+            activeProcess = false;
+        }
+
+        // Initialize first view
+        document.addEventListener('DOMContentLoaded', () => {
+            resetTerminal();
+        });
+    </script>
+</body></html>

@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Space Grotesk", sans-serif;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+}
+
+@layer components {
+  .glass-nav {
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid #e2e8f0;
+  }
+  .dark .glass-nav {
+    background-color: rgba(10, 10, 10, 0.7);
+    border-color: rgba(19, 91, 236, 0.1);
+  }
+  .glow-spotlight {
+    background: radial-gradient(
+      circle at var(--x, 50%) var(--y, 50%),
+      rgba(19, 91, 236, 0.15) 0%,
+      rgba(10, 10, 10, 0) 70%
+    );
+  }
+  .light .glow-spotlight {
+    background: radial-gradient(
+      circle at var(--x, 50%) var(--y, 50%),
+      rgba(19, 91, 236, 0.05) 0%,
+      rgba(248, 250, 252, 0) 70%
+    );
+  }
+  .ribbon-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 40s linear infinite;
+  }
+  .whatsapp-pulse {
+    box-shadow: 0 0 0 0 rgba(19, 91, 236, 0.7);
+    animation: pulse-primary 2s infinite;
+  }
+  .grid-3d {
+    perspective: 1000px;
+  }
+  .card-3d {
+    transform: rotateX(10deg) rotateY(-5deg);
+    transition: transform 0.5s ease;
+  }
+  .card-3d:hover {
+    transform: rotateX(0deg) rotateY(0deg) translateY(-10px);
+  }
+  .mesh-bg {
+    background-image:
+      radial-gradient(at 0% 0%, hsla(220, 100%, 15%, 1) 0, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(220, 100%, 10%, 1) 0, transparent 50%);
+  }
+  .light .mesh-bg {
+    background-image:
+      radial-gradient(at 0% 0%, hsla(220, 100%, 95%, 1) 0, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(220, 100%, 98%, 1) 0, transparent 50%);
+  }
+  .card-shadow {
+    border-color: rgba(255, 255, 255, 0.05);
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+  .dark .card-shadow:hover {
+    border-color: rgba(19, 91, 236, 0.5);
+    background-color: rgba(19, 91, 236, 0.05);
+  }
+  .light .card-shadow {
+    border-color: #e2e8f0;
+    background-color: #ffffff;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .light .card-shadow:hover {
+    box-shadow:
+      0 20px 25px -5px rgba(0, 0, 0, 0.1),
+      0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    border-color: rgba(19, 91, 236, 0.2);
+  }
+  .mask-edge {
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      black 10%,
+      black 90%,
+      transparent
+    );
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent,
+      black 10%,
+      black 90%,
+      transparent
+    );
+  }
+  .cursor-blink {
+    animation: blink 1s step-end infinite;
+  }
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes pulse-primary {
+  0% {
+    box-shadow: 0 0 0 0 rgba(19, 91, 236, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(19, 91, 236, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(19, 91, 236, 0);
+  }
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Dynamic Ribbon Hover Effects */
+.ribbon-track > div {
+  filter: grayscale(100%);
+  opacity: 0.6;
+  transition: all 0.3s ease;
+}
+
+.ribbon-track:hover > div {
+  opacity: 0.4; /* Dim others when interacting */
+}
+
+/* Hovered Item */
+.ribbon-track > div:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: scale(1.1);
+  z-index: 10;
+  box-shadow: 0 10px 30px -10px rgba(19, 91, 236, 0.3);
+  border-color: rgba(19, 91, 236, 0.3);
+}
+
+/* Next Sibling */
+.ribbon-track > div:hover + div {
+  filter: grayscale(0%);
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+/* Previous Sibling */
+.ribbon-track > div:has(+ div:hover) {
+  filter: grayscale(0%);
+  opacity: 0.8;
+  transform: scale(1.05);
+}

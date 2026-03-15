@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="es"><head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TMCLBG6C');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wembla | Automatización para Organizaciones</title>
+<meta name="description" content="Automatización inteligente, agentes de IA y desarrollo web robusto para empresas. Descubre cómo Wembla optimiza y escala tu negocio."/>
+
+<!-- Open Graph / Social Media -->
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://wembla.com/"/>
+<meta property="og:title" content="Wembla | Automatización para Organizaciones"/>
+<meta property="og:description" content="Automatización inteligente, agentes de IA y desarrollo web robusto para empresas. Descubre cómo Wembla optimiza y escala tu negocio."/>
+<meta property="og:image" content="https://wembla.com/imagenes/Wembla_logo%20deep%20blue.png"/>
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="imagenes/Wembla_Icono%20deep%20blue.png"/>
+
+<link href="style.css" rel="stylesheet"/>
+<script>document.documentElement.style.setProperty("transition","none");window.addEventListener("DOMContentLoaded",()=>{setTimeout(()=>{document.documentElement.style.removeProperty("transition")},100)});</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .glass-nav {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid #e2e8f0;
+        }
+        .dark .glass-nav {
+            background-color: rgba(10, 10, 10, 0.7);
+            border-color: rgba(19, 91, 236, 0.1);
+        }
+        .glow-spotlight {
+            background: radial-gradient(circle at var(--x, 50%) var(--y, 50%), rgba(19, 91, 236, 0.15) 0%, rgba(10, 10, 10, 0) 70%);
+        }
+        .light .glow-spotlight {
+            background: radial-gradient(circle at var(--x, 50%) var(--y, 50%), rgba(19, 91, 236, 0.05) 0%, rgba(248, 250, 252, 0) 70%);
+        }
+        .ribbon-track {
+            display: flex;
+            width: max-content;
+            animation: scroll 40s linear infinite;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .whatsapp-pulse {
+            box-shadow: 0 0 0 0 rgba(19, 91, 236, 0.7);
+            animation: pulse-primary 2s infinite;
+        }
+        @keyframes pulse-primary {
+            0% { box-shadow: 0 0 0 0 rgba(19, 91, 236, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(19, 91, 236, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(19, 91, 236, 0); }
+        }
+        .grid-3d {
+            perspective: 1000px;
+        }
+        .card-3d {
+            transform: rotateX(10deg) rotateY(-5deg);
+            transition: transform 0.5s ease;
+        }
+        .card-3d:hover {
+            transform: rotateX(0deg) rotateY(0deg) translateY(-10px);
+        }
+        .mesh-bg {
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(220,100%,15%,1) 0, transparent 50%), 
+                radial-gradient(at 100% 0%, hsla(220,100%,10%,1) 0, transparent 50%);
+        }
+        .light .mesh-bg {
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(220,100%,95%,1) 0, transparent 50%), 
+                radial-gradient(at 100% 0%, hsla(220,100%,98%,1) 0, transparent 50%);
+        }
+        .card-shadow {
+            border-color: rgba(255, 255, 255, 0.05);
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        .dark .card-shadow:hover {
+            border-color: rgba(19, 91, 236, 0.5);
+            background-color: rgba(19, 91, 236, 0.05);
+        }
+        .light .card-shadow {
+            border-color: #e2e8f0;
+            background-color: #ffffff;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .light .card-shadow:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border-color: rgba(19, 91, 236, 0.2);
+        }
+        .mask-edge {
+            mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+            -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+        }
+        .cursor-blink {
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        
+        /* Dynamic Ribbon Hover Effects */
+        .ribbon-track > div {
+            filter: grayscale(100%);
+            opacity: 0.6;
+            transition: all 0.3s ease;
+        }
+        
+        .ribbon-track:hover > div {
+            opacity: 0.4; /* Dim others when interacting */
+        }
+        
+        /* Hovered Item */
+        .ribbon-track > div:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+            transform: scale(1.1);
+            z-index: 10;
+            box-shadow: 0 10px 30px -10px rgba(19, 91, 236, 0.3);
+            border-color: rgba(19, 91, 236, 0.3);
+        }
+        
+        /* Next Sibling */
+        .ribbon-track > div:hover + div {
+            filter: grayscale(0%);
+            opacity: 0.8;
+            transform: scale(1.05);
+        }
+        
+        /* Previous Sibling */
+        .ribbon-track > div:has(+ div:hover) {
+            filter: grayscale(0%);
+            opacity: 0.8;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 font-display selection:bg-primary selection:text-white transition-colors duration-300">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TMCLBG6C"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-6xl">
+<div class="glass-nav px-6 py-4 rounded-xl flex items-center justify-between shadow-lg">
+<a href="index.html" class="flex-shrink-0 flex items-center gap-2 cursor-pointer transition-transform hover:scale-105">
+    <img src="imagenes/Wembla_logo%20deep%20blue.png" alt="Wembla" class="h-8 w-auto dark:hidden block">
+    <img src="imagenes/Wembla_wembla%20white.png" alt="Wembla" class="h-8 w-auto hidden dark:block">
+</a>
+<div class="hidden md:flex items-center gap-8 text-sm font-medium tracking-widest uppercase">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="index.html#agentes">Agentes de IA</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="index.html#servicios">Servicios</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="noticias.html">Noticias</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</div>
+<div class="flex items-center gap-3">
+<button id="theme-toggle" aria-label="Cambiar tema" class="hidden md:flex w-10 h-10 items-center justify-center rounded-lg hover:bg-slate-100 dark:hover:bg-white/10 transition-colors text-slate-600 dark:text-slate-300" onclick="toggleTheme()">
+<span class="material-symbols-outlined" id="theme-icon">light_mode</span>
+</button>
+<a class="hidden md:flex p-2 text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="https://www.linkedin.com/company/wemblahn" target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/SVG/linkedin-svgrepo-com.svg" class="w-8 h-8" alt="LinkedIn" />
+</a>
+<a class="transition-transform active:scale-95 whatsapp-pulse rounded-lg h-9 sm:h-10 flex items-center justify-center p-0" href="https://wa.me/50494743695?text=Me%20gustaria%20automatizar%20mi%20negocio." target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/SVG/Digital_Glyph_Green.svg" width="36" height="36" alt="WhatsApp" class="h-9 w-9 p-0.5 object-contain block dark:hidden sm:hidden rounded-lg">
+    <img src="imagenes/SVG/Digital_Glyph_White.svg" width="36" height="36" alt="WhatsApp" class="h-9 w-9 p-0.5 object-contain hidden dark:block dark:sm:hidden rounded-lg">
+    <img src="imagenes/SVG/WhatsAppButtonGreenMedium.svg" width="130" height="40" alt="WhatsApp" class="h-10 w-auto hidden sm:block dark:hidden rounded-lg">
+    <img src="imagenes/SVG/WhatsAppButtonWhiteMedium.svg" width="130" height="40" alt="WhatsApp" class="h-10 w-auto hidden dark:sm:block rounded-lg">
+</a>
+<button aria-label="Menú" class="md:hidden w-9 h-9 flex items-center justify-center rounded-lg hover:bg-slate-100 dark:hover:bg-white/10 transition-colors text-slate-600 dark:text-slate-300" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden glass-nav mt-2 rounded-xl shadow-lg p-4 animate-fade-in-up" style="animation-duration:0.2s">
+<div class="flex flex-col gap-3 text-sm font-medium tracking-widest uppercase">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors py-2 border-b border-slate-200 dark:border-white/10" href="index.html#agentes">Agentes de IA</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors py-2 border-b border-slate-200 dark:border-white/10" href="index.html#servicios">Servicios</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors py-2 border-b border-slate-200 dark:border-white/10" href="noticias.html">Noticias</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors py-2" href="#contacto">Contacto</a>
+</div>
+<div class="flex items-center justify-between mt-3 pt-3 border-t border-slate-200 dark:border-white/10">
+<a class="p-2 text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="https://www.linkedin.com/company/wemblahn" target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/SVG/linkedin-svgrepo-com.svg" class="w-6 h-6" alt="LinkedIn" />
+</a>
+<button aria-label="Cambiar tema" class="flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10 transition-colors text-slate-600 dark:text-slate-300 text-sm" onclick="toggleTheme()">
+<span class="material-symbols-outlined text-base" id="theme-icon-mobile">light_mode</span>
+<span id="theme-label-mobile">Modo Claro</span>
+</button>
+</div>
+</div>
+</nav>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuBtn = document.querySelector('button[aria-label="Menú"]');
+    
+    if(mobileMenu && menuBtn) {
+        // Close when clicking a link inside mobile menu
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Close when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    }
+});
+
+function toggleTheme(){
+    document.documentElement.classList.toggle('dark');
+    document.documentElement.classList.toggle('light');
+    updateThemeIcons();
+}
+function updateThemeIcons(){
+    var isDark = document.documentElement.classList.contains('dark');
+    var icon = isDark ? 'light_mode' : 'dark_mode';
+    var label = isDark ? 'Modo Claro' : 'Modo Oscuro';
+    document.getElementById('theme-icon').textContent = icon;
+    document.getElementById('theme-icon-mobile').textContent = icon;
+    document.getElementById('theme-label-mobile').textContent = label;
+}
+updateThemeIcons();
+</script>
+<main>
+<header class="relative pt-32 pb-16 lg:pt-40 lg:pb-24 overflow-hidden mesh-bg">
+<div class="absolute inset-0 glow-spotlight pointer-events-none"></div>
+<div class="container mx-auto px-6 relative z-10 text-center">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold tracking-[0.2em] uppercase mb-6">
+        <span class="relative flex h-2 w-2">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+        </span>
+        Centro de Información
+    </div>
+    <h1 class="text-4xl md:text-6xl font-bold leading-tight tracking-tight mb-6 text-slate-900 dark:text-white">
+        Noticias y <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-500">Novedades</span>
+    </h1>
+    <p class="max-w-2xl mx-auto text-slate-600 dark:text-slate-400 text-lg mb-8 leading-relaxed">
+        Descubre las últimas tendencias en IA, automatización y cómo nuestras soluciones están transformando organizaciones.
+    </p>
+</div>
+<div class="absolute -bottom-20 left-1/2 -translate-x-1/2 w-[120%] h-64 bg-primary/5 blur-[120px] rounded-[100%]"></div>
+</header>
+
+<section class="py-16 bg-white dark:bg-background-dark/30 min-h-[500px]" id="noticias-feed">
+<div class="container mx-auto px-6">
+    <!-- Filters Bar -->
+    <div id="filters-bar" class="mb-10 flex flex-col md:flex-row items-start md:items-center gap-4">
+        <!-- Date Filter -->
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-slate-400 text-lg">calendar_month</span>
+            <select id="filter-date" onchange="applyFilters()" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 rounded-lg px-4 py-2 text-sm text-slate-700 dark:text-slate-300 focus:outline-none focus:border-primary transition-colors cursor-pointer">
+                <option value="all">Todas las fechas</option>
+                <option value="7">Última semana</option>
+                <option value="30">Último mes</option>
+                <option value="90">Últimos 3 meses</option>
+            </select>
+        </div>
+        <!-- Category Filter Pills -->
+        <div id="category-pills" class="flex flex-wrap gap-2">
+            <!-- Populated dynamically -->
+        </div>
+    </div>
+
+    <!-- News Grid -->
+    <div id="news-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="col-span-full py-20 flex flex-col items-center justify-center text-slate-500 animate-pulse">
+            <span class="material-icons animate-spin text-4xl mb-4 text-primary">autorenew</span>
+            <p>Sincronizando últimas noticias...</p>
+        </div>
+    </div>
+
+    <!-- No Results Message -->
+    <div id="no-results" class="hidden py-20 flex flex-col items-center justify-center text-slate-500">
+        <span class="material-symbols-outlined text-5xl mb-4 text-slate-400">search_off</span>
+        <p class="text-lg font-medium mb-2">No se encontraron noticias</p>
+        <p class="text-sm">Intenta con otros filtros.</p>
+    </div>
+</div>
+</section>
+
+<!-- News Blog Post Modal -->
+<div id="modal-news" class="modal fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
+    <div class="modal-backdrop absolute inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity" onclick="closeModal('modal-news')"></div>
+    <div class="modal-content relative bg-white dark:bg-slate-900 rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-hidden transform scale-95 transition-transform duration-300">
+        <button onclick="closeModal('modal-news')" class="absolute top-6 right-6 w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors z-10">
+            <span class="material-icons text-sm">close</span>
+        </button>
+        <div class="overflow-y-auto max-h-[90vh] p-8 sm:p-12 relative">
+            <div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-primary/10 to-transparent"></div>
+            <div class="relative z-10">
+                <!-- Category & Date -->
+                <div class="flex items-center gap-3 mb-6">
+                    <span id="modal-category" class="bg-primary/10 text-primary text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider"></span>
+                    <span id="modal-date" class="text-slate-400 text-xs"></span>
+                </div>
+                <!-- Title -->
+                <h2 id="modal-title" class="text-3xl font-bold mb-6 text-slate-900 dark:text-white leading-tight"></h2>
+                <div class="h-1 w-16 bg-primary mb-8"></div>
+
+                <!-- Blog Content -->
+                <div id="modal-body" class="space-y-8 text-slate-600 dark:text-slate-400 leading-relaxed">
+                    <!-- Intro -->
+                    <p id="modal-intro" class="text-lg"></p>
+
+                    <!-- Importance -->
+                    <div class="bg-primary/5 border-l-4 border-primary rounded-r-xl p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="material-symbols-outlined text-primary">trending_up</span>
+                            <h3 class="font-bold text-slate-900 dark:text-white text-sm uppercase tracking-wider">¿Por qué es importante?</h3>
+                        </div>
+                        <p id="modal-importance"></p>
+                    </div>
+
+                    <!-- Impact -->
+                    <div class="bg-cyan-500/5 border-l-4 border-cyan-500 rounded-r-xl p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="material-symbols-outlined text-cyan-500">business</span>
+                            <h3 class="font-bold text-slate-900 dark:text-white text-sm uppercase tracking-wider">Impacto en organizaciones</h3>
+                        </div>
+                        <p id="modal-impact"></p>
+                    </div>
+
+                    <!-- Takeaway -->
+                    <div class="bg-emerald-500/5 border-l-4 border-emerald-500 rounded-r-xl p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="material-symbols-outlined text-emerald-500">lightbulb</span>
+                            <h3 class="font-bold text-slate-900 dark:text-white text-sm uppercase tracking-wider">¿Qué podemos aprender?</h3>
+                        </div>
+                        <p id="modal-takeaway"></p>
+                    </div>
+                </div>
+
+                <!-- Source Link at the bottom -->
+                <div class="mt-10 pt-6 border-t border-slate-200 dark:border-white/10 flex items-center justify-between">
+                    <span class="text-xs text-slate-400 uppercase tracking-wider">Fuente original</span>
+                    <a id="modal-source-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-primary text-sm font-bold hover:text-primary/80 transition-colors group/link">
+                        Ver artículo original <span class="material-icons text-xs group-hover/link:translate-x-1 transition-transform">open_in_new</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</main>
+<footer class="pt-24 pb-12 bg-slate-50 dark:bg-background-dark border-t border-slate-200 dark:border-white/5 relative" id="contacto">
+<div class="container mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+<div class="col-span-1 md:col-span-1">
+<a href="index.html" class="flex items-center gap-2 mb-6 cursor-pointer transition-transform hover:scale-105 inline-block">
+    <img src="imagenes/Wembla_logo%20deep%20blue.png" alt="Wembla" class="h-8 w-auto dark:hidden block" loading="lazy">
+    <img src="imagenes/Wembla_wembla%20white.png" alt="Wembla" class="h-8 w-auto hidden dark:block" loading="lazy">
+</a>
+<p class="text-slate-500 text-sm leading-relaxed mb-6">
+                    Evolucion operativa: delegando lo rutinario para potenciar lo humano.
+                </p>
+<div class="flex gap-4">
+<a class="w-12 h-12 rounded-lg bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 flex items-center justify-center hover:bg-primary/20 hover:border-primary/50 transition-all text-slate-600 dark:text-white" href="https://www.linkedin.com/company/wemblahn" target="_blank">
+    <img src="imagenes/SVG/linkedin-svgrepo-com.svg" class="w-6 h-6" alt="LinkedIn" loading="lazy" />
+</a>
+<a class="w-12 h-12 rounded-lg bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 flex items-center justify-center hover:bg-primary/20 hover:border-primary/50 transition-all text-slate-600 dark:text-white" href="https://www.facebook.com/profile.php?id=61580222077674&ref=PROFILE_EDIT_xav_ig_profile_page_web" target="_blank">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" class="w-5 h-5" alt="Facebook" loading="lazy" />
+</a>
+<a class="w-12 h-12 rounded-lg bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 flex items-center justify-center hover:bg-primary/20 hover:border-primary/50 transition-all text-slate-600 dark:text-white" href="https://www.threads.net/@wembla.hn?xmt=AQF0ABneNYzxiKntG_rHWxV647nkXPRUD9OVNRHWAyLhWaE" target="_blank">
+    <img src="https://cdn.simpleicons.org/threads/000000" class="w-5 h-5 dark:invert" alt="Threads" loading="lazy" />
+</a>
+<a class="w-12 h-12 rounded-lg bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 flex items-center justify-center hover:bg-primary/20 hover:border-primary/50 transition-all text-slate-600 dark:text-white" href="https://www.instagram.com/wembla.hn/" target="_blank">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" class="w-5 h-5" alt="Instagram" loading="lazy" />
+</a>
+</div>
+</div>
+<div class="col-span-1">
+<h4 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-[0.2em] text-xs">Navegación</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="index.html">Inicio</a></li>
+<li><a class="hover:text-primary transition-colors" href="index.html#servicios">Servicios</a></li>
+<!-- <li><a class="hover:text-primary transition-colors" href="#">Estudios de Caso</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Blog</a></li> -->
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-[0.2em] text-xs">Legal</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="privacidad.html">Privacidad y Confidencialidad</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-[0.2em] text-xs">Suscripción</h4>
+<p class="text-sm text-slate-500 mb-4">Conoce mas sobre las noticias de IA y sus usos.</p>
+<form id="newsletter-form" class="relative" onsubmit="submitForm(event, 'newsletter-form')">
+<input id="newsletter-email" class="w-full bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-primary transition-colors text-slate-900 dark:text-white" placeholder="Email" type="email" required/>
+<button id="newsletter-submit" type="submit" class="absolute right-2 top-1/2 -translate-y-1/2 text-primary font-bold text-xs uppercase hover:text-primary/80 transition-colors">Enviar</button>
+</form>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-200 dark:border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="text-xs text-slate-500 uppercase tracking-widest">© 2026 CHR S. A. de C. V. | WEMBLA | Todos los derechos reservados.</span>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+<span class="text-xs text-slate-500 uppercase tracking-widest">Creado por Wembla.</span>
+</div>
+</div>
+</div>
+</footer>
+<a id="typebot-custom-trigger" class="fixed bottom-8 right-8 w-14 h-14 bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 rounded-full flex items-center justify-center z-[60] whatsapp-pulse group transition-transform hover:scale-110 p-3 shadow-xl cursor-pointer">
+    <img src="imagenes/Wembla_Icono%20deep%20blue.png" class="w-full h-full object-contain dark:hidden block" alt="Autómata de Chat" loading="lazy" />
+    <img src="imagenes/Wembla_Icono%20grey.png" class="w-full h-full object-contain hidden dark:block" alt="Autómata de Chat" loading="lazy" />
+</a>
+
+<script type="module">
+import Typebot from 'https://cdn.jsdelivr.net/npm/@typebot.io/js@0/dist/web.js'
+
+Typebot.initPopup({
+  typebot: "wembla-brief-1g3pw0a",
+  apiHost: "https://bot.wembla.com",
+  theme: {
+    chatWindow: { backgroundColor: "#cccbcb" },
+  },
+});
+
+document.getElementById('typebot-custom-trigger').addEventListener('click', (e) => {
+  e.preventDefault();
+  // Push Typebot open event to dataLayer for GTM
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({'event': 'typebot_open'});
+  Typebot.toggle();
+});
+</script>
+
+<!-- Modals -->
+<!-- Modal: Automatización de Procesos -->
+<div id="modal-procesos" class="modal fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
+    <div class="modal-backdrop absolute inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity" onclick="closeModal('modal-procesos')"></div>
+    <div class="modal-content relative bg-white dark:bg-slate-900 rounded-2xl shadow-2xl w-full max-w-2xl overflow-hidden transform scale-95 transition-transform duration-300">
+        <button onclick="closeModal('modal-procesos')" class="absolute top-6 right-6 w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors z-10">
+            <span class="material-icons text-sm">close</span>
+        </button>
+        <div class="p-8 sm:p-12 relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-primary/10 to-transparent"></div>
+            <div class="relative z-10">
+                <span class="material-icons text-primary text-5xl mb-6">auto_awesome</span>
+                <h3 class="text-3xl font-bold mb-4 text-slate-900 dark:text-white">Automatización de Procesos</h3>
+                <div class="h-1 w-12 bg-primary mb-8"></div>
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-8">Libera a tu equipo de tareas repetitivas y manuales. Implementamos flujos lógicos avanzados (RPA) que conectan tus aplicaciones existentes para ejecutar procesos de extremo a extremo sin intervención humana. Desde la entrada de datos hasta la generación de reportes, optimizamos el tiempo y reducimos errores.</p>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons text-primary/80 mt-1">check_circle</span>
+                        <div>
+                            <h4 class="font-bold text-slate-900 dark:text-white">Eliminación de trabajo manual</h4>
+                            <p class="text-sm text-slate-500">Delega ingresos de datos y copiado entre sistemas.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons text-primary/80 mt-1">check_circle</span>
+                        <div>
+                            <h4 class="font-bold text-slate-900 dark:text-white">Reducción de errores</h4>
+                            <p class="text-sm text-slate-500">La precisión del software asegura resultados de calidad constante.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Integración de LLMs -->
+<div id="modal-llms" class="modal fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
+    <div class="modal-backdrop absolute inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity" onclick="closeModal('modal-llms')"></div>
+    <div class="modal-content relative bg-white dark:bg-slate-900 rounded-2xl shadow-2xl w-full max-w-2xl overflow-hidden transform scale-95 transition-transform duration-300">
+        <button onclick="closeModal('modal-llms')" class="absolute top-6 right-6 w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors z-10">
+            <span class="material-icons text-sm">close</span>
+        </button>
+        <div class="p-8 sm:p-12 relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-primary/10 to-transparent"></div>
+            <div class="relative z-10">
+                <span class="material-icons text-primary text-5xl mb-6">psychology</span>
+                <h3 class="text-3xl font-bold mb-4 text-slate-900 dark:text-white">Integración de LLMs</h3>
+                <div class="h-1 w-12 bg-primary mb-8"></div>
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-8">Lleva el poder de la Inteligencia Artificial Generativa a tus datos privados. Implementamos y calibramos Modelos de Lenguaje Grande (LLMs) personalizados para que entiendan tu contexto, analicen documentos extensos, respondan consultas de clientes y generen contenido basado estrictamente en el conocimiento de tu empresa, garantizando la seguridad de tu información.</p>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons text-primary/80 mt-1">check_circle</span>
+                        <div>
+                            <h4 class="font-bold text-slate-900 dark:text-white">Análisis semántico avanzado</h4>
+                            <p class="text-sm text-slate-500">Extrae insights ocultos en miles de documentos en segundos.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons text-primary/80 mt-1">check_circle</span>
+                        <div>
+                            <h4 class="font-bold text-slate-900 dark:text-white">Privacidad garantizada</h4>
+                            <p class="text-sm text-slate-500">Arquitecturas locales o aisladas donde tus datos no alimentan modelos públicos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Sistemas Expertos -->
+<div id="modal-sistemas" class="modal fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
+    <div class="modal-backdrop absolute inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity" onclick="closeModal('modal-sistemas')"></div>
+    <div class="modal-content relative bg-white dark:bg-slate-900 rounded-2xl shadow-2xl w-full max-w-2xl overflow-hidden transform scale-95 transition-transform duration-300">
+        <button onclick="closeModal('modal-sistemas')" class="absolute top-6 right-6 w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors z-10">
+            <span class="material-icons text-sm">close</span>
+        </button>
+        <div class="p-8 sm:p-12 relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-primary/10 to-transparent"></div>
+            <div class="relative z-10">
+                <span class="material-icons text-primary text-5xl mb-6">hub</span>
+                <h3 class="text-3xl font-bold mb-4 text-slate-900 dark:text-white">Sistemas Expertos</h3>
+                <div class="h-1 w-12 bg-primary mb-8"></div>
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-8">Diseñamos el "cerebro central" de tu empresa. Conectamos tus bases de datos, CRMs, ERPs y herramientas de comunicación en un solo núcleo lógico. Estos sistemas expertos operan bajo reglas de negocio complejas, toman decisiones en tiempo real basadas en condiciones predefinidas y orquestan múltiples agentes para resolver problemas multidisciplinarios de manera autónoma.</p>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons text-primary/80 mt-1">check_circle</span>
+                        <div>
+                            <h4 class="font-bold text-slate-900 dark:text-white">Visión Holística</h4>
+                            <p class="text-sm text-slate-500">Unifica silos de datos y herramientas dispares.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons text-primary/80 mt-1">check_circle</span>
+                        <div>
+                            <h4 class="font-bold text-slate-900 dark:text-white">Orquestación Inteligente</h4>
+                            <p class="text-sm text-slate-500">El sistema decide qué agente o activar según el escenario en tiempo real.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Mensaje Enviado -->
+<div id="modal-success" class="modal fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
+    <div class="modal-backdrop absolute inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity" onclick="closeModal('modal-success')"></div>
+    <div class="modal-content relative bg-white dark:bg-slate-900 rounded-2xl shadow-2xl w-full max-w-sm overflow-hidden transform scale-95 transition-transform duration-300 text-center">
+        <button onclick="closeModal('modal-success')" class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors z-10">
+            <span class="material-icons text-sm">close</span>
+        </button>
+        <div class="p-8 pb-10">
+            <div class="w-20 h-20 bg-green-100 dark:bg-green-900/30 text-green-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                <span class="material-icons text-4xl">check_circle</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-2 text-slate-900 dark:text-white">¡Gracias!</h3>
+            <p class="text-slate-600 dark:text-slate-400">Hemos recibido tu mensaje. Nos pondremos en contacto contigo pronto.</p>
+            <button onclick="closeModal('modal-success')" class="mt-8 w-full bg-primary text-white py-3 rounded-xl font-bold hover:bg-primary/90 transition-all">Aceptar</button>
+        </div>
+    </div>
+</div>
+
+    <script>
+        // Modal Logic
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            
+            // Trigger animation
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                const content = modal.querySelector('.modal-content');
+                if (content) {
+                    content.classList.remove('scale-95');
+                    content.classList.add('scale-100');
+                }
+            }, 10);
+            
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            
+            modal.classList.add('opacity-0');
+            const content = modal.querySelector('.modal-content');
+            if (content) {
+                content.classList.remove('scale-100');
+                content.classList.add('scale-95');
+            }
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }, 300);
+        }
+
+        // Webhook Submission Logic
+        async function submitForm(event, formId) {
+            event.preventDefault();
+            const btn = document.getElementById(formId === 'contact-form' ? 'contact-submit' : 'newsletter-submit');
+            const originalText = btn.innerHTML;
+            
+            // Loading state
+            btn.innerHTML = formId === 'contact-form' 
+                ? '<span class="material-icons animate-spin">refresh</span> Enviando...' 
+                : '...';
+            btn.disabled = true;
+
+            const payload = { source: formId };
+            if (formId === 'contact-form') {
+                payload.name = document.getElementById('contact-name').value;
+                payload.email = document.getElementById('contact-email').value;
+                payload.description = document.getElementById('contact-description').value;
+            } else {
+                payload.email = document.getElementById('newsletter-email').value;
+            }
+
+            try {
+                // Using Cloudflare Function proxy to hide API key
+                const response = await fetch('/api/submit', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (response.ok) {
+                    if (formId === 'contact-form') {
+                        document.getElementById('contact-form').reset();
+                        // Push conversion event to dataLayer for GTM
+                        window.dataLayer = window.dataLayer || [];
+                        window.dataLayer.push({'event': 'contact_form_submit'});
+                        openModal('modal-success');
+                    } else {
+                        document.getElementById('newsletter-form').reset();
+                        btn.innerHTML = '<span class="material-icons text-green-500 font-bold">check</span>';
+                        setTimeout(() => { btn.innerHTML = originalText; btn.disabled = false; }, 3000);
+                        return; // return early to avoid reset below
+                    }
+                } else {
+                    alert('Hubo un error al enviar el mensaje. Inténtalo de nuevo.');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('No se pudo conectar con el servidor. Por favor, revisa tu conexión.');
+            }
+            
+            btn.innerHTML = originalText;
+            btn.disabled = false;
+        }
+
+        // ===== NEWS SYSTEM =====
+        let allArticles = [];
+        let activeCategory = 'all';
+
+        function formatDateES(dateStr) {
+            if (!dateStr) return '';
+            try {
+                const months = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+                const d = new Date(dateStr + 'T00:00:00');
+                return `${d.getDate()} ${months[d.getMonth()]}, ${d.getFullYear()}`;
+            } catch { return dateStr; }
+        }
+
+        // Build category pills from data
+        function buildCategoryPills(articles) {
+            const cats = [...new Set(articles.map(a => a.category))].sort();
+            const container = document.getElementById('category-pills');
+            
+            // "All" pill
+            let html = `<button onclick="setCategory('all')" data-cat="all" class="cat-pill px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider border transition-all bg-primary text-white border-primary">Todas</button>`;
+            
+            cats.forEach(cat => {
+                html += `<button onclick="setCategory('${cat}')" data-cat="${cat}" class="cat-pill px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider border transition-all bg-transparent text-slate-500 dark:text-slate-400 border-slate-200 dark:border-white/10 hover:border-primary hover:text-primary">${cat}</button>`;
+            });
+            container.innerHTML = html;
+        }
+
+        function setCategory(cat) {
+            activeCategory = cat;
+            // Update pill styles
+            document.querySelectorAll('.cat-pill').forEach(pill => {
+                if (pill.dataset.cat === cat) {
+                    pill.className = 'cat-pill px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider border transition-all bg-primary text-white border-primary';
+                } else {
+                    pill.className = 'cat-pill px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider border transition-all bg-transparent text-slate-500 dark:text-slate-400 border-slate-200 dark:border-white/10 hover:border-primary hover:text-primary';
+                }
+            });
+            applyFilters();
+        }
+
+        function applyFilters() {
+            const dateDays = document.getElementById('filter-date').value;
+            const now = new Date();
+
+            let filtered = allArticles.filter(a => {
+                // Category filter
+                if (activeCategory !== 'all' && a.category !== activeCategory) return false;
+                // Date filter
+                if (dateDays !== 'all') {
+                    const articleDate = new Date(a.date + 'T00:00:00');
+                    const diff = (now - articleDate) / (1000 * 60 * 60 * 24);
+                    if (diff > parseInt(dateDays)) return false;
+                }
+                return true;
+            });
+
+            renderArticles(filtered);
+        }
+
+        function renderArticles(articles) {
+            const container = document.getElementById('news-container');
+            const noResults = document.getElementById('no-results');
+
+            if (articles.length === 0) {
+                container.innerHTML = '';
+                noResults.classList.remove('hidden');
+                return;
+            }
+
+            noResults.classList.add('hidden');
+            container.innerHTML = '';
+
+            articles.forEach((news, idx) => {
+                const article = document.createElement('article');
+                article.className = "group bg-slate-50 dark:bg-slate-900/50 rounded-2xl border border-slate-200 dark:border-white/10 overflow-hidden hover:border-primary/50 transition-all card-shadow cursor-pointer";
+                article.style.opacity = '0';
+                article.style.transform = 'translateY(20px)';
+                article.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                article.style.transitionDelay = `${idx * 80}ms`;
+
+                article.innerHTML = `
+                    <div class="p-6 md:p-8">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="bg-primary/10 text-primary text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">${news.category}</span>
+                            <span class="text-slate-400 text-xs">${formatDateES(news.date)}</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary transition-colors leading-tight">
+                            ${news.title}
+                        </h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6 line-clamp-3">
+                            ${news.excerpt}
+                        </p>
+                        <span class="inline-flex items-center gap-2 text-primary text-sm font-bold group/link">
+                            Leer más <span class="material-icons text-xs group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+                        </span>
+                    </div>
+                `;
+
+                article.addEventListener('click', () => openNewsModal(news));
+                container.appendChild(article);
+                
+                // Trigger entrance animation
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => {
+                        article.style.opacity = '1';
+                        article.style.transform = 'translateY(0)';
+                    });
+                });
+            });
+        }
+
+        // Open blog-post modal
+        function openNewsModal(news) {
+            document.getElementById('modal-category').textContent = news.category;
+            document.getElementById('modal-date').textContent = formatDateES(news.date);
+            document.getElementById('modal-title').textContent = news.title;
+
+            const blog = news.blog || {};
+            document.getElementById('modal-intro').textContent = blog.intro || news.excerpt;
+            document.getElementById('modal-importance').textContent = blog.importance || '';
+            document.getElementById('modal-impact').textContent = blog.impact || '';
+            document.getElementById('modal-takeaway').textContent = blog.takeaway || '';
+            document.getElementById('modal-source-link').href = news.sourceUrl || '#';
+
+            openModal('modal-news');
+        }
+
+        // Fetch and initialize
+        async function fetchNews() {
+            const container = document.getElementById('news-container');
+            
+            try {
+                const resp = await fetch('/data/noticias.json');
+                if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+                const data = await resp.json();
+                allArticles = data.articles || [];
+
+                if (allArticles.length === 0) {
+                    container.innerHTML = `
+                        <div class="col-span-full py-20 flex flex-col items-center justify-center text-slate-500">
+                            <span class="material-icons text-4xl mb-4 text-slate-400">article</span>
+                            <p>No hay noticias disponibles por el momento.</p>
+                        </div>`;
+                    return;
+                }
+
+                buildCategoryPills(allArticles);
+                renderArticles(allArticles);
+
+            } catch (error) {
+                console.error('Error loading news:', error);
+                container.innerHTML = `
+                    <div class="col-span-full py-20 flex flex-col items-center justify-center text-slate-500">
+                        <span class="material-icons text-4xl mb-4 text-red-400">cloud_off</span>
+                        <p class="mb-4">No se pudieron cargar las noticias.</p>
+                        <button onclick="fetchNews()" class="px-6 py-2 bg-primary text-white rounded-lg text-sm font-bold hover:bg-primary/90 transition-colors">
+                            Reintentar
+                        </button>
+                    </div>`;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', fetchNews);
+    </script>
+</body></html>
